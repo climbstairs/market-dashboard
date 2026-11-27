@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T03:46:58Z",
+  "updated": "2026-11-27T03:47:27Z",
   "verdict": {
     "regime": "blind_trend",
     "label": "맹목적 추세 추종",
@@ -91,8 +91,8 @@
       "day_bp": -6.0
     },
     "dxy": {
-      "level": 103.8,
-      "day_pct": 0.13
+      "level": 103.68,
+      "day_pct": 0.01
     },
     "curve": {
       "level": 0.24,
