@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T03:32:50Z",
+  "updated": "2026-12-01T10:12:12Z",
   "verdict": {
     "regime": "blind_trend",
     "label": "맹목적 추세 추종",
@@ -78,41 +78,41 @@
     ],
     "summary": "최근 6건 중 3건 '갭다운 후 회복' — 하방 충격 소화 경향",
     "internals": {
-      "sphb_splv": 3.74,
-      "xly_xlp": 1.69,
-      "index_day": 1.62,
+      "sphb_splv": 3.8,
+      "xly_xlp": 1.88,
+      "index_day": 0.63,
       "riskoff": false,
       "tag": "내부도 동반 — 표면 반응과 일치"
     }
   },
   "stage2": {
     "y10": {
-      "level": 4.94,
-      "day_bp": 9.0
+      "level": 4.92,
+      "day_bp": -1.0
     },
     "dxy": {
-      "level": 104.01,
-      "day_pct": 0.33
+      "level": 104.18,
+      "day_pct": -0.21
     },
     "curve": {
-      "level": 0.25,
-      "prev": 0.24,
+      "level": 0.19,
+      "prev": 0.25,
       "inverted": false
     },
-    "context": "주가 회복 + 금리·달러 동반 상승 → '호재를 악재로'(금리 우려) 맥락. 양봉은 안도가 아니라 금리 상승을 견디는 회복으로 해석.",
-    "context_cls": "a"
+    "context": "주가 상승 + 금리·달러 안정 → 순수 안도(골디락스)에 가까움.",
+    "context_cls": "g"
   },
   "stage3": {
     "breadth": {
-      "value": 4.84,
+      "value": 2.82,
       "state": "광범위 ↑",
       "meter": 75,
       "cls": "g"
     },
     "hy": {
-      "level": 3.77,
-      "chg20d": 0.51,
-      "meter": 30,
+      "level": 3.68,
+      "chg20d": 0.24,
+      "meter": 28,
       "alert": true
     },
     "putcall": {
