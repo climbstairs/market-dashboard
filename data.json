@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02T17:01:29Z",
+  "updated": "2026-12-03T21:11:24Z",
   "verdict": {
-    "regime": "blind_trend",
-    "label": "맹목적 추세 추종",
-    "color": "#60a5fa",
-    "strategy": "표면은 견조하나 내부·신용 경계. 추세 추종하되 헤지 동반 권고.",
-    "conflict": true
+    "regime": "healthy",
+    "label": "호재 민감 장세",
+    "color": "#34d399",
+    "strategy": "표면·내부가 함께 견조. 주도주 매수, 가벼운 악재는 저가매수 기회.",
+    "conflict": false
   },
   "stage1": {
     "latest": {
@@ -78,41 +78,41 @@
     ],
     "summary": "최근 6건 중 3건 '갭다운 후 회복' — 하방 충격 소화 경향",
     "internals": {
-      "sphb_splv": -1.62,
-      "xly_xlp": -1.13,
-      "index_day": -0.03,
-      "riskoff": true,
-      "tag": "지수 대비 내부 risk-off — '둔감'이 아닌 방어적 반응"
+      "sphb_splv": 2.24,
+      "xly_xlp": -0.51,
+      "index_day": 0.06,
+      "riskoff": false,
+      "tag": "내부도 동반 — 표면 반응과 일치"
     }
   },
   "stage2": {
     "y10": {
-      "level": 5.07,
-      "day_bp": 2.0
+      "level": 5.08,
+      "day_bp": 0.0
     },
     "dxy": {
-      "level": 104.86,
-      "day_pct": 0.13
+      "level": 105.09,
+      "day_pct": 0.24
     },
     "curve": {
-      "level": 0.19,
-      "prev": 0.25,
+      "level": 0.21,
+      "prev": 0.22,
       "inverted": false
     },
-    "context": "주가 하락 + 금리 하락 → 성장 우려형 risk-off (안전자산 선호).",
-    "context_cls": "r"
+    "context": "주가 움직임에 금리·달러가 동조하지 않음 → 매크로보다 수급/차익 요인.",
+    "context_cls": "a"
   },
   "stage3": {
     "breadth": {
-      "value": 2.39,
+      "value": 2.15,
       "state": "광범위 ↑",
       "meter": 75,
       "cls": "g"
     },
     "hy": {
-      "level": 3.51,
-      "chg20d": 0.11,
-      "meter": 22,
+      "level": 3.48,
+      "chg20d": 0.16,
+      "meter": 21,
       "alert": false
     },
     "putcall": {
