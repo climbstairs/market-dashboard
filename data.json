@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:11:24Z",
+  "updated": "2026-12-04T10:49:08Z",
   "verdict": {
     "regime": "healthy",
     "label": "호재 민감 장세",
@@ -78,9 +78,9 @@
     ],
     "summary": "최근 6건 중 3건 '갭다운 후 회복' — 하방 충격 소화 경향",
     "internals": {
-      "sphb_splv": 2.24,
-      "xly_xlp": -0.51,
-      "index_day": 0.06,
+      "sphb_splv": 2.21,
+      "xly_xlp": -0.52,
+      "index_day": 0.04,
       "riskoff": false,
       "tag": "내부도 동반 — 표면 반응과 일치"
     }
@@ -91,12 +91,12 @@
       "day_bp": 0.0
     },
     "dxy": {
-      "level": 105.09,
-      "day_pct": 0.24
+      "level": 105.26,
+      "day_pct": 0.21
     },
     "curve": {
-      "level": 0.21,
-      "prev": 0.22,
+      "level": 0.22,
+      "prev": 0.21,
       "inverted": false
     },
     "context": "주가 움직임에 금리·달러가 동조하지 않음 → 매크로보다 수급/차익 요인.",
@@ -104,7 +104,7 @@
   },
   "stage3": {
     "breadth": {
-      "value": 2.15,
+      "value": 2.16,
       "state": "광범위 ↑",
       "meter": 75,
       "cls": "g"
