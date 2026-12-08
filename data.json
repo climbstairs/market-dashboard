@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:06:46Z",
+  "updated": "2026-12-08T07:17:32Z",
   "verdict": {
     "regime": "complacency",
     "label": "호재 둔감 (고점 경계)",
@@ -78,21 +78,21 @@
     ],
     "summary": "최근 6건 중 3건 '갭다운 후 회복' — 하방 충격 소화 경향",
     "internals": {
-      "sphb_splv": -4.09,
-      "xly_xlp": -1.67,
-      "index_day": -1.5,
+      "sphb_splv": -2.65,
+      "xly_xlp": -2.0,
+      "index_day": -0.95,
       "riskoff": true,
       "tag": "지수 대비 내부 risk-off — '둔감'이 아닌 방어적 반응"
     }
   },
   "stage2": {
     "y10": {
-      "level": 5.02,
-      "day_bp": -5.0
+      "level": 5.0,
+      "day_bp": -2.0
     },
     "dxy": {
-      "level": 104.94,
-      "day_pct": -0.09
+      "level": 104.65,
+      "day_pct": 0.01
     },
     "curve": {
       "level": 0.22,
@@ -104,15 +104,15 @@
   },
   "stage3": {
     "breadth": {
-      "value": 2.03,
+      "value": 2.78,
       "state": "광범위 ↑",
       "meter": 75,
       "cls": "g"
     },
     "hy": {
-      "level": 3.48,
-      "chg20d": 0.0,
-      "meter": 21,
+      "level": 3.55,
+      "chg20d": 0.13,
+      "meter": 23,
       "alert": false
     },
     "putcall": {
