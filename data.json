@@ -1,26 +1,35 @@
 {
-  "updated": "2026-12-10T09:57:58Z",
+  "updated": "2026-12-11T11:10:05Z",
   "verdict": {
-    "regime": "blind_trend",
-    "label": "맹목적 추세 추종",
-    "color": "#60a5fa",
-    "strategy": "표면은 견조하나 내부·신용 경계. 추세 추종하되 헤지 동반 권고.",
-    "conflict": true
+    "regime": "stress",
+    "label": "악재 민감 장세",
+    "color": "#f87171",
+    "strategy": "현금 비중 확대, 펀더멘탈 확실한 방어주 위주 재편.",
+    "conflict": false
   },
   "stage1": {
     "latest": {
-      "date": "12-09",
-      "name": "FOMC",
-      "oc_pct": 0.35,
-      "day_pct": 0.05,
-      "vol_ratio": 0.81,
-      "pattern": "갭다운→양봉 회복",
-      "cls": "g",
-      "gap_pct": -0.3,
-      "date_full": "2026-12-09",
+      "date": "12-10",
+      "name": "CPI",
+      "oc_pct": -2.01,
+      "day_pct": -2.93,
+      "vol_ratio": 1.21,
+      "pattern": "갭다운→음봉 (투매 지속)",
+      "cls": "r",
+      "gap_pct": -0.94,
+      "date_full": "2026-12-10",
       "strong_vol": false
     },
     "ledger": [
+      {
+        "date": "12-10",
+        "name": "CPI",
+        "oc_pct": -2.01,
+        "day_pct": -2.93,
+        "vol_ratio": 1.21,
+        "pattern": "갭다운→음봉 (투매 지속)",
+        "cls": "r"
+      },
       {
         "date": "12-09",
         "name": "FOMC",
@@ -65,54 +74,45 @@
         "vol_ratio": 1.3,
         "pattern": "갭업→양봉 지속",
         "cls": "g"
-      },
-      {
-        "date": "10-29",
-        "name": "PCE",
-        "oc_pct": 0.07,
-        "day_pct": -0.38,
-        "vol_ratio": 1.06,
-        "pattern": "갭다운→양봉 회복",
-        "cls": "g"
       }
     ],
-    "summary": "최근 6건 중 4건 '갭다운 후 회복' — 하방 충격 소화 경향",
+    "summary": "최근 6건 중 3건 '갭다운 후 회복' — 하방 충격 소화 경향",
     "internals": {
-      "sphb_splv": 2.68,
-      "xly_xlp": 0.23,
-      "index_day": 0.05,
-      "riskoff": false,
-      "tag": "내부도 동반 — 표면 반응과 일치"
+      "sphb_splv": -3.08,
+      "xly_xlp": -0.4,
+      "index_day": -2.93,
+      "riskoff": true,
+      "tag": "지수 대비 내부 risk-off — '둔감'이 아닌 방어적 반응"
     }
   },
   "stage2": {
     "y10": {
-      "level": 4.94,
-      "day_bp": -7.0
+      "level": 4.93,
+      "day_bp": -1.0
     },
     "dxy": {
-      "level": 104.8,
-      "day_pct": 0.14
+      "level": 105.09,
+      "day_pct": -0.55
     },
     "curve": {
-      "level": 0.14,
-      "prev": 0.18,
+      "level": 0.15,
+      "prev": 0.14,
       "inverted": false
     },
-    "context": "주가 움직임에 금리·달러가 동조하지 않음 → 매크로보다 수급/차익 요인.",
-    "context_cls": "a"
+    "context": "주가 하락 + 금리 하락 → 성장 우려형 risk-off (안전자산 선호).",
+    "context_cls": "r"
   },
   "stage3": {
     "breadth": {
-      "value": 2.25,
+      "value": 2.96,
       "state": "광범위 ↑",
       "meter": 75,
       "cls": "g"
     },
     "hy": {
-      "level": 3.6,
-      "chg20d": 0.3,
-      "meter": 25,
+      "level": 3.65,
+      "chg20d": 0.35,
+      "meter": 27,
       "alert": true
     },
     "putcall": {
