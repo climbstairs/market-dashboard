@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-15T15:44:43Z",
+  "updated": "2026-12-16T09:37:47Z",
   "verdict": {
-    "regime": "complacency",
-    "label": "호재 둔감 (고점 경계)",
-    "color": "#fbbf24",
-    "strategy": "추가 매수 자제, 분할 매도로 차익 실현.",
+    "regime": "stress",
+    "label": "악재 민감 장세",
+    "color": "#f87171",
+    "strategy": "현금 비중 확대, 펀더멘탈 확실한 방어주 위주 재편.",
     "conflict": false
   },
   "stage1": {
@@ -78,24 +78,24 @@
     ],
     "summary": "최근 6건 중 3건 '갭다운 후 회복' — 하방 충격 소화 경향",
     "internals": {
-      "sphb_splv": 0.82,
-      "xly_xlp": -0.02,
-      "index_day": -0.3,
-      "riskoff": false,
-      "tag": "내부도 동반 — 표면 반응과 일치"
+      "sphb_splv": -1.06,
+      "xly_xlp": 0.4,
+      "index_day": -1.11,
+      "riskoff": true,
+      "tag": "지수 대비 내부 risk-off — '둔감'이 아닌 방어적 반응"
     }
   },
   "stage2": {
     "y10": {
       "level": 4.86,
-      "day_bp": 0.0
+      "day_bp": -2.0
     },
     "dxy": {
-      "level": 105.91,
-      "day_pct": -0.01
+      "level": 106.24,
+      "day_pct": 0.3
     },
     "curve": {
-      "level": 0.14,
+      "level": 0.17,
       "prev": 0.14,
       "inverted": false
     },
@@ -104,15 +104,15 @@
   },
   "stage3": {
     "breadth": {
-      "value": 1.73,
+      "value": 2.82,
       "state": "광범위 ↑",
       "meter": 75,
       "cls": "g"
     },
     "hy": {
-      "level": 3.8,
-      "chg20d": 0.57,
-      "meter": 31,
+      "level": 3.85,
+      "chg20d": 0.51,
+      "meter": 33,
       "alert": true
     },
     "putcall": {
