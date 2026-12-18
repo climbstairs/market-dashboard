@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T01:55:50Z",
+  "updated": "2026-12-18T01:00:37Z",
   "verdict": {
-    "regime": "stress",
-    "label": "악재 민감 장세",
-    "color": "#f87171",
-    "strategy": "현금 비중 확대, 펀더멘탈 확실한 방어주 위주 재편.",
+    "regime": "complacency",
+    "label": "호재 둔감 (고점 경계)",
+    "color": "#fbbf24",
+    "strategy": "추가 매수 자제, 분할 매도로 차익 실현.",
     "conflict": false
   },
   "stage1": {
@@ -78,41 +78,41 @@
     ],
     "summary": "최근 6건 중 3건 '갭다운 후 회복' — 하방 충격 소화 경향",
     "internals": {
-      "sphb_splv": 0.81,
-      "xly_xlp": -0.25,
-      "index_day": -1.27,
+      "sphb_splv": 4.24,
+      "xly_xlp": -0.09,
+      "index_day": 1.1,
       "riskoff": false,
       "tag": "내부도 동반 — 표면 반응과 일치"
     }
   },
   "stage2": {
     "y10": {
-      "level": 4.89,
-      "day_bp": 6.0
+      "level": 4.97,
+      "day_bp": 8.0
     },
     "dxy": {
-      "level": 106.49,
-      "day_pct": 0.73
+      "level": 106.04,
+      "day_pct": -0.55
     },
     "curve": {
-      "level": 0.19,
-      "prev": 0.17,
+      "level": 0.18,
+      "prev": 0.19,
       "inverted": false
     },
-    "context": "주가 하락 + 금리 상승 → 긴축/금리 우려 주도 하락.",
-    "context_cls": "r"
+    "context": "주가 움직임에 금리·달러가 동조하지 않음 → 매크로보다 수급/차익 요인.",
+    "context_cls": "a"
   },
   "stage3": {
     "breadth": {
-      "value": 1.82,
+      "value": 1.9,
       "state": "광범위 ↑",
       "meter": 75,
       "cls": "g"
     },
     "hy": {
-      "level": 3.91,
-      "chg20d": 0.48,
-      "meter": 35,
+      "level": 3.89,
+      "chg20d": 0.42,
+      "meter": 34,
       "alert": true
     },
     "putcall": {
