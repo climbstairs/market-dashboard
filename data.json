@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:00:37Z",
+  "updated": "2026-12-19T00:54:00Z",
   "verdict": {
     "regime": "complacency",
     "label": "호재 둔감 (고점 경계)",
@@ -78,25 +78,25 @@
     ],
     "summary": "최근 6건 중 3건 '갭다운 후 회복' — 하방 충격 소화 경향",
     "internals": {
-      "sphb_splv": 4.24,
-      "xly_xlp": -0.09,
-      "index_day": 1.1,
+      "sphb_splv": 0.61,
+      "xly_xlp": 0.72,
+      "index_day": 1.15,
       "riskoff": false,
       "tag": "내부도 동반 — 표면 반응과 일치"
     }
   },
   "stage2": {
     "y10": {
-      "level": 4.97,
-      "day_bp": 8.0
+      "level": 4.98,
+      "day_bp": 1.0
     },
     "dxy": {
-      "level": 106.04,
-      "day_pct": -0.55
+      "level": 106.44,
+      "day_pct": 0.37
     },
     "curve": {
-      "level": 0.18,
-      "prev": 0.19,
+      "level": 0.17,
+      "prev": 0.18,
       "inverted": false
     },
     "context": "주가 움직임에 금리·달러가 동조하지 않음 → 매크로보다 수급/차익 요인.",
@@ -104,16 +104,16 @@
   },
   "stage3": {
     "breadth": {
-      "value": 1.9,
-      "state": "광범위 ↑",
-      "meter": 75,
-      "cls": "g"
+      "value": 0.0,
+      "state": "중립",
+      "meter": 55,
+      "cls": "a"
     },
     "hy": {
-      "level": 3.89,
-      "chg20d": 0.42,
-      "meter": 34,
-      "alert": true
+      "level": 3.71,
+      "chg20d": 0.19,
+      "meter": 28,
+      "alert": false
     },
     "putcall": {
       "value": null,
