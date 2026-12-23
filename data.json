@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:52:24Z",
+  "updated": "2026-12-23T01:46:22Z",
   "verdict": {
     "regime": "blind_trend",
     "label": "맹목적 추세 추종",
@@ -88,19 +88,19 @@
   "stage2": {
     "y10": {
       "level": 5.01,
-      "day_bp": 3.0
+      "day_bp": 0.0
     },
     "dxy": {
-      "level": 106.26,
-      "day_pct": 0.1
+      "level": 106.15,
+      "day_pct": -0.01
     },
     "curve": {
-      "level": 0.16,
-      "prev": 0.17,
+      "level": 0.17,
+      "prev": 0.16,
       "inverted": false
     },
-    "context": "주가 움직임에 금리·달러가 동조하지 않음 → 매크로보다 수급/차익 요인.",
-    "context_cls": "a"
+    "context": "주가 상승 + 금리·달러 안정 → 순수 안도(골디락스)에 가까움.",
+    "context_cls": "g"
   },
   "stage3": {
     "breadth": {
@@ -110,9 +110,9 @@
       "cls": "r"
     },
     "hy": {
-      "level": 3.65,
-      "chg20d": -0.11,
-      "meter": 27,
+      "level": 3.57,
+      "chg20d": -0.06,
+      "meter": 24,
       "alert": false
     },
     "putcall": {
