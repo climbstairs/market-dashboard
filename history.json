@@ -1024,5 +1024,11 @@
     "regime": "stress",
     "label": "악재 민감 장세",
     "conflict": false
+  },
+  {
+    "date": "2027-01-02",
+    "regime": "stress",
+    "label": "악재 민감 장세",
+    "conflict": true
   }
 ]

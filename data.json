@@ -1,11 +1,11 @@
 {
-  "updated": "2027-01-01T02:10:43Z",
+  "updated": "2027-01-02T02:13:29Z",
   "verdict": {
     "regime": "stress",
     "label": "악재 민감 장세",
     "color": "#f87171",
     "strategy": "현금 비중 확대, 펀더멘탈 확실한 방어주 위주 재편.",
-    "conflict": false
+    "conflict": true
   },
   "stage1": {
     "latest": {
@@ -78,11 +78,11 @@
     ],
     "summary": "최근 6건 중 3건 '갭다운 후 회복' — 하방 충격 소화 경향",
     "internals": {
-      "sphb_splv": 0.31,
-      "xly_xlp": 0.66,
-      "index_day": -0.9,
-      "riskoff": false,
-      "tag": "내부도 동반 — 표면 반응과 일치"
+      "sphb_splv": -0.56,
+      "xly_xlp": -0.47,
+      "index_day": -0.85,
+      "riskoff": true,
+      "tag": "지수 대비 내부 risk-off — '둔감'이 아닌 방어적 반응"
     }
   },
   "stage2": {
@@ -91,8 +91,8 @@
       "day_bp": 14.0
     },
     "dxy": {
-      "level": 107.45,
-      "day_pct": 0.42
+      "level": 107.44,
+      "day_pct": 0.41
     },
     "curve": {
       "level": 0.23,
@@ -104,10 +104,10 @@
   },
   "stage3": {
     "breadth": {
-      "value": -0.19,
-      "state": "중립",
-      "meter": 55,
-      "cls": "a"
+      "value": -0.79,
+      "state": "약화 ↓",
+      "meter": 35,
+      "cls": "r"
     },
     "hy": {
       "level": 3.56,
